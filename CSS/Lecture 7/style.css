@@ -1,0 +1,37 @@
+/* class selector */
+.wrapper{
+    background-color: aqua;
+}
+
+/* .container{
+    color: rgb(67, 221, 221);
+} */
+
+/* id selector */
+#hello{
+    color: rgb(67, 221, 221);
+}
+
+/* pseudo selector */
+ul li:nth-child(4){
+    color: black;
+    background-color: red;
+}
+
+/* ul li:nth-last-child(4){
+    color: black;
+    background-color: red;
+} */
+
+/* for multiples of some number */
+ul li:nth-of-type(2n + 1){
+    background-color: purple;
+}
+
+
+/* hover */
+ul li:hover{
+    background-color: aquamarine;
+    color: white;
+}
+
