@@ -1,0 +1,41 @@
+
+h1{
+    color: red;
+}
+
+
+#container{
+    border: 1px solid black;
+    width: 700px;
+    height: 400px;
+    background-image: url(./image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-size: auto; */
+    /* background-size: contain; */
+}
+
+
+p{
+
+    /* color: white; */
+
+    /* color: rgba(red, green, blue, alpha); */
+
+    color: #0000ff;
+
+    /* color: hsla(hue, saturation, lightness, alpha); */
+   
+}
+
+
+body{
+    background: linear-gradient(120deg,red,blue);
+    /* background: radial-gradient(red,blue); */
+    /* background: conic-gradient(red,blue); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-attachment: fixed; */
+    background-attachment: scroll;
+}
+
