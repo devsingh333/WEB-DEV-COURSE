@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    background-color: yellow;
+    border: 1px solid black;
+}
+
+/* div span:nth-child(3){
+    background-color: purple;
+} */
+
+
+/* whenever using absolute -> keep the parent element in relative */
+
+/* whenever using sticky -> give a top: value -> it doesn't come out of parent body unlike fixed */
+
+#box3{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    background-color: purple;
+    z-index: -1;
+}
+
+.wrapper{
+    position: relative;
+    border: 1px solid black;
+}
