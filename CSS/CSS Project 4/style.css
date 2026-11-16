@@ -1,0 +1,248 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    /* box-shadow: 2px 4px 10px black;
+    border: 1px solid rgba(0, 0, 0, 0.082); */
+    border-radius: 12px;
+    width: 60vw;
+    gap: 52px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+h1 {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  font-size: 40px;
+  color: #080808;
+  -webkit-transition: all 0.4s ease 0s;
+  -o-transition: all 0.4s ease 0s;
+  transition: all 0.4s ease 0s;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.5em;
+  line-height: 1.3;
+}
+h1 em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.two h1 {
+  text-transform: capitalize;
+}
+.two h1:before {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 2px;
+  content: "";
+  background-color: #c50000;
+}
+
+.two h1 span {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  line-height: 3em;
+  padding-left: 0.25em;
+  color: rgba(0, 0, 0, 0.4);
+  padding-bottom: 10px;
+}
+.alt-two h1 {
+  text-align:center;
+}
+.alt-two h1:before {
+  left:50%; margin-left:-30px;
+}
+
+
+.store{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 47px;
+}
+
+.shoes{
+    background-color: rgb(242, 242, 242);
+    width: 25%;
+    height: 43vh;
+    border: 1px solid rgba(0, 0, 0, 0.082);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    overflow: visible;
+}
+
+.about{
+    display: flex;
+    justify-content: space-between;
+}
+
+.name,.more,.price{
+    margin: 4px;
+}
+
+.more{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+}
+
+#pair{
+    border-radius: 12px;
+    width: 229px;
+}
+
+#cartImg{
+    padding-top: 20px;
+    padding-right: 10px;
+    width: 40px;
+}
+
+#cartImg:hover{
+    transition: 0.2s ease-out;
+    transform: scale(1.2) translateY(-5px);
+}
+
+
+.img{
+    width: 100%;
+    transition: transform 0.4s ease;
+    object-fit: contain;
+    display: block;
+    border: none;
+    box-shadow: none;
+}
+
+.img:hover{
+    transform: scale(1.2) translateY(-19px);
+}
+
+
+.img {
+    border: none;
+    box-shadow: none;
+    position: relative;
+    border-radius: 0;
+    background: transparent;
+}
+
+.img img {
+    display: block;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+}
+
+.about {
+    border: none;
+    box-shadow: none;
+    padding: 0px 2px 3px 3px;
+}
+
+
+
+/* Card container clips the zooming image */
+.image-card {
+  position: relative;
+  width: 320px;
+  height: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Image zoom on card hover */
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.image-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Floating frosted-glass love button */
+.love-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.love-btn:hover {
+  transform: scale(1.1);
+  background: #ffffff;
+}
+
+.love-btn input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.love-btn .heart-icon {
+  width: 20px;
+  height: 20px;
+  fill: transparent;
+  stroke: #334155;
+  stroke-width: 2;
+  transition: fill 0.2s ease, stroke 0.2s ease;
+}
+
+/* Checked ("Loved") state */
+.love-btn input:checked + .heart-icon {
+  fill: #f43f5e;
+  stroke: #f43f5e;
+  animation: heart-pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Keyboard focus ring */
+.love-btn:has(input:focus-visible) {
+  outline: 3px solid rgba(244, 63, 94, 0.5);
+  outline-offset: 2px;
+}
+
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
