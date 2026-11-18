@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar{
+    height: 56px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    background-color: #000000;
+}
+
+.leftnav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.leftnav img:first-child {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.leftnav img:last-child {
+    width: 95px;
+    height: auto;
+    cursor: pointer;
+}
+
+
+
+.centernav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 9px;
+    /* margin: 0; */
+}
+
+.centernav input {
+    width: 500px;
+    height: 40px;
+    margin-right: 0;
+    flex: 0 1 500px;
+    padding: 0 15px;
+    font-size: 16px;
+    color: white;
+    background-color: #121212;
+    border: 1px solid #303030;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    outline: none;
+}
+
+.centernav input:focus {
+    border: 1px solid #1c62b9;
+}
+
+.centernav img:first-of-type {
+    width: 40px;
+    height: 40px;
+    margin-left: 0;
+    cursor: pointer;
+}
+
+.centernav img:last-of-type {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#search {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+#bar {
+    transform: none;
+    margin: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+#lens {
+    display: block;
+    transform: none;
+    background-color: #FFFFFF14;
+    width: 64px;
+    height: 40px;
+    margin: 0;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    cursor: pointer;
+}
+
+#mic{
+    /* color: black; */
+    background-color: #FFFFFF14;
+    border-radius: 50%;
+}
+
+
+
+.rightnav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.rightnav img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.create{
+    display: flex;
+    gap: 2px;
+}
+
+.rightnav span {
+    font-size: 17px;
+    padding-top: 5.5px;
+    cursor: pointer;
+    color: white;
+}
+
+
+.create{
+    width: 103px;
+    height: 40px;
+    background-color: #FFFFFF14;
+    border-radius: 25px;
+    transform: translateY(4px);
+}
