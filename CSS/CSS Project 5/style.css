@@ -12,7 +12,7 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 16px;
-    background-color: #000000;
+    background-color: #000000f1;
 }
 
 .leftnav {
@@ -116,8 +116,8 @@
 }
 
 .rightnav img {
-    width: 32px;
-    height: 32px;
+    width: 31px;
+    height: 31px;
     object-fit: contain;
     cursor: pointer;
 }
@@ -128,8 +128,10 @@
 }
 
 .rightnav span {
-    font-size: 17px;
-    padding-top: 5.5px;
+    font-size: 14px;
+    padding-left: 3px;
+    padding-bottom: 1px;
+    font-family: Roboto, Arial, sans-serif;
     cursor: pointer;
     color: white;
 }
@@ -140,5 +142,112 @@
     height: 40px;
     background-color: #FFFFFF14;
     border-radius: 25px;
-    transform: translateY(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.ytpremium{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 672.4px;
+    background-image: url(https://www.gstatic.com/youtube/img/promos/growth/ytp_lp2_background_web_dark_4098x2304.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+.premiumlogo img{
+    height: 40px;
+    transform: translateY(67px);
+}
+
+.ytpremium span:first-of-type{
+    font-family: "YouTube Sans", Roboto, sans-serif;
+    font-size: 57.8px;
+    font-weight: 700;
+    transform: translateY(55px);
+}
+
+#plans{
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 17.6px;
+    transform: translateY(18px);
+}
+
+#feature{
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 17.6px;
+    transform: translateY(50px);
+}
+
+.get{
+    width: 228.78px;
+    height: 48px;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 48px;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 500;
+    -webkit-tap-highlight-color: transparent;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 24px;
+    background-color: #3f87de;
+    transform: translateY(5px);
+    
+}
+
+.get:hover{
+    cursor: pointer;
+    background-color: #5aa3fd;
+}
+
+#money{
+    width: 360px;
+    height: 21.6px;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    transform: translateY(-12px);
+}
+
+#money a{
+    text-decoration: none;
+    color: #3EA6FF;
+}
+
+#restrictions{
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 12px;
+    color: #3EA6FF;
+    transform: translateY(-28px);
+}
+
+
+
+
+
+
+
+
+
+
+.perks{
+    width: 1312px;
+    height: 254px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 64px;
+    margin: 0 auto;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.948);
 }
