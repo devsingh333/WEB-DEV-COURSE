@@ -8,11 +8,14 @@
 .navbar{
     height: 56px;
     width: 100%;
+    position: fixed;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 16px;
-    background-color: #000000f1;
+    background-color: #000000e7;
 }
 
 .leftnav {
@@ -241,13 +244,119 @@
 
 
 .perks{
-    width: 1312px;
+    width: 100%;
     height: 254px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     padding: 32px 64px;
-    margin: 0 auto;
+    /* margin: 0 auto; */
     color: white;
-    background-color: rgba(0, 0, 0, 0.948);
+    background-color: rgba(0, 0, 0, 0.936);
+}
+
+.perks img{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: auto;
+}
+
+.perks p{
+    width: 264px;
+    height: 66px;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    transform: translateY(20px);
+}
+
+
+
+
+
+
+
+.pick{
+    width: 100%;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.939);
+}
+
+.pick p{
+    font-family: "YouTube Sans", Roboto, sans-serif;
+    font-size: 57.8px;
+    font-weight: 700;
+    text-align: center;
+    color: white;
+    transform: translateY(65px);
+}
+
+
+
+
+
+.membership{
+    width: 100%;
+    height: 350px;
+    background-color: rgba(0, 0, 0, 0.939);
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    font-family: "YouTube Sans", Roboto, sans-serif;
+}
+
+.membership > div{
+    width: 284px;
+    height: 274px;
+    background-color: #303030;
+    border-radius: 28px;
+    padding: 20px;
+    color: white;
+}
+
+.individual > p{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#p149 p:first-of-type{
+    font-size: 12px;
+    padding-top: 20px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+#p149 p:nth-child(2){
+    font-size: 19px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+
+#p149 p:nth-child(3){
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.claim{
+    width: 245.78px;
+    height: 48px;
+    color: black;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 48px;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 500;
+    -webkit-tap-highlight-color: transparent;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 24px;
+    background-color: #3f87de;
+    transform: translateY(45px);
+}
+
+.claim:hover{
+    cursor: pointer;
+    background-color: #5aa3fd;
 }
