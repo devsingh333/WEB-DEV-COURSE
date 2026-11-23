@@ -353,10 +353,201 @@
     cursor: pointer;
     border-radius: 24px;
     background-color: #3f87de;
-    transform: translateY(45px);
+    transform: translateY(49px);
 }
 
 .claim:hover{
     cursor: pointer;
     background-color: #5aa3fd;
+}
+
+
+
+.family > p{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#p299 p:first-of-type{
+    font-size: 12px;
+    padding-top: 20px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+#p299 p:nth-child(2){
+    font-size: 19px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+#p299 p:nth-child(3){
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#p299 p:last-of-type{
+    font-size: 12px;
+    padding-top: 2px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+.claim2{
+    width: 245.78px;
+    height: 48px;
+    color: rgb(8, 95, 234);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 48px;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 500;
+    -webkit-tap-highlight-color: transparent;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 24px;
+    background-color: #2d4574;
+    transform: translateY(21px);
+}
+
+.claim2:hover{
+    cursor: pointer;
+    background-color: rgba(128, 128, 128, 0.533);
+}
+
+
+.two > p{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#p219 p:first-of-type{
+    font-size: 12px;
+    padding-top: 20px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+#p219 p:nth-child(2){
+    font-size: 19px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+#p219 p:nth-child(3){
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#p219 p:last-of-type{
+    font-size: 12px;
+    padding-top: 2px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+
+.claim3{
+    width: 245.78px;
+    height: 48px;
+    color: rgb(8, 95, 234);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 48px;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 500;
+    -webkit-tap-highlight-color: transparent;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 24px;
+    background-color: #2d4574;
+    transform: translateY(21px);
+}
+
+.claim3:hover{
+    cursor: pointer;
+    background-color: rgba(128, 128, 128, 0.533);
+}
+
+
+
+
+
+.student > p{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#p89 p:first-of-type{
+    font-size: 12px;
+    padding-top: 20px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+#p89 p:nth-child(2){
+    font-size: 19px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+#p89 p:nth-child(3){
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#p89 p:last-of-type{
+    font-size: 12px;
+    padding-top: 2px;
+    color: rgba(255, 255, 255, 0.614);
+}
+
+.claim4{
+    width: 245.78px;
+    height: 48px;
+    color: rgb(8, 95, 234);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 48px;
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 500;
+    -webkit-tap-highlight-color: transparent;
+    text-align: center;
+    font-family: Roboto, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 24px;
+    background-color: #2d4574;
+    transform: translateY(21px);
+}
+
+.claim4:hover{
+    cursor: pointer;
+    background-color: rgba(128, 128, 128, 0.533);
+}
+
+
+
+
+
+.lite{
+    width: 100%;
+    height: 390px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.940);
+    font-family: "YouTube Sans", Roboto, sans-serif;
+
+}
+
+.lite a{
+    text-decoration: none;
+}
+
+.lite1{
+    text-align: center;
+    font-size: 18px;
+    transform: translateY(70px);
+}
+
+.lite2{
+    text-align: center;
+    font-size: 64px;
+    font-weight: 700;
+    transform: translateY(190px);
 }
