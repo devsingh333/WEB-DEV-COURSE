@@ -551,3 +551,56 @@
     font-weight: 700;
     transform: translateY(190px);
 }
+
+
+
+
+
+
+
+.ultimate{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.939);
+    height: 550px;
+    color: white;
+    justify-content: space-evenly;
+    font-family: "YouTube Sans", Roboto, sans-serif;
+}
+
+.sentence>p:first-of-type{
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.sentence>p:last-of-type{
+    font-size: 18px;
+    width: 544px;
+    color: #aaa;
+}
+
+.sentence{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+
+
+.enjoy{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.939);
+    color: white;
+    justify-content: space-evenly;
+    font-family: "YouTube Sans", Roboto, sans-serif;
+}
+
+
+
+.play{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.939);
+    color: white;
+    justify-content: space-evenly;
+    font-family: "YouTube Sans", Roboto, sans-serif;
+}
