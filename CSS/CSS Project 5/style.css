@@ -661,7 +661,7 @@
 
 .now{
     width: 100%;
-    height: 402px;
+    height: 422px;
     color: white;
     background-color: rgba(0, 0, 0, 0.939);
     font-family: "YouTube Sans", Roboto, sans-serif;
@@ -674,7 +674,7 @@
 
 #try{
     font-weight: 600;
-    font-size: 70px;
+    font-size: 60px;
 }
 
 #prepaid{
@@ -683,9 +683,119 @@
 }
 
 #innow{
-    transform: translateY(120px);
+    transform: translateY(90px);
 }
 
 .now a{
     text-decoration: none;
+    font-size: 12px;
+}
+
+#res{
+    transform: translateY(120px);
+}
+
+
+
+.last{
+    width: 100%;
+    height: 810px;
+    background-color: rgba(0, 0, 0, 0.939);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quest{
+    width: 1250px;
+    height: 650px;
+    background-color: #fff;
+}
+
+
+
+
+/* Outer black background */
+.faq-wrapper {
+  background-color: #0f0f0f;
+  padding: 40px 20px;
+  font-family: "YouTube Sans", Roboto, Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* Dark gray rounded container */
+.faq-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #212121;
+  border-radius: 16px;
+  padding: 48px 56px;
+}
+
+.faq-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 32px 0;
+}
+
+/* Accordion rows & subtle bottom dividers */
+details {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 22px 0;
+}
+
+details:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Question row layout */
+summary {
+  list-style: none; /* Hides default browser triangle */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hides default triangle in Safari */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Custom CSS chevron arrow */
+summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid #ffffff;
+  border-bottom: 1.5px solid #ffffff;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+  margin-right: 6px;
+}
+
+/* Rotates arrow upward when open */
+details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+/* Answer text & bullet points */
+.faq-answer {
+  margin-top: 16px;
+  color: #aaaaaa;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.faq-answer p {
+  margin: 0 0 6px 0;
+}
+
+.faq-answer ul {
+  margin: 0;
+  padding-left: 18px;
 }
