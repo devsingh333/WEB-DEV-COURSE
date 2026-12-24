@@ -94,6 +94,68 @@
 // console.log(id);
 
 
-let arr3 = [1,2,3,4,5,6,7];
-let [first,second,third,fourth,...restRemaining] = arr3;
-console.log(restRemaining);
+// let arr3 = [1,2,3,4,5,6,7];
+// let [first,second,third,fourth,...restRemaining] = arr3;
+// console.log(restRemaining);
+
+
+
+
+// function sum(a,...num){
+//     let Total = a + num[0] + num[1];
+//     console.log(num);
+    
+//     console.log(Total);
+    
+// }
+
+// sum(4,5,6);
+
+
+
+
+// let arr4 = [3,5,7,9,12];
+// arr4.forEach(function(val){
+//     val += 5;
+//     console.log(val);
+
+// })
+
+
+
+
+let arr5 = [1,2,3,4,5];
+// const newArr = arr5.map((val) => {
+    //     val *= 5;
+    //     console.log(val)
+// });
+
+// console.log(newArr);
+
+
+
+
+// const newArr = arr5.filter((val) => {
+//     if(val <= 3){
+//         return val;
+//     }
+// })
+
+// console.log(newArr)
+
+
+// const newArr = arr5.reduce((acc, cur) => acc += cur, 0);
+// console.log(newArr);
+
+
+let arr6 = [
+    {name:"rinku", course:"btech", branch:"cse"},
+    {name:"pinku", course:"btech", branch:"mech"},
+    {name:"akshat", course:"btech", branch:"civ"},
+    {name:"manu", course:"btech", branch:"cse"},
+    {name:"kamal", course:"btech", branch:"ds"},
+];
+
+const newArr = arr6.filter((val) => val.branch === 'cse').map((val) => val.name);
+console.log(newArr);
+
