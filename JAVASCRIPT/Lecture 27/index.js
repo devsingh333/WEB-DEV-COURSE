@@ -148,14 +148,26 @@ let arr5 = [1,2,3,4,5];
 // console.log(newArr);
 
 
-let arr6 = [
-    {name:"rinku", course:"btech", branch:"cse"},
-    {name:"pinku", course:"btech", branch:"mech"},
-    {name:"akshat", course:"btech", branch:"civ"},
-    {name:"manu", course:"btech", branch:"cse"},
-    {name:"kamal", course:"btech", branch:"ds"},
-];
+// let arr6 = [
+//     {name:"rinku", course:"btech", branch:"cse"},
+//     {name:"pinku", course:"btech", branch:"mech"},
+//     {name:"akshat", course:"btech", branch:"civ"},
+//     {name:"manu", course:"btech", branch:"cse"},
+//     {name:"kamal", course:"btech", branch:"ds"},
+// ];
 
-const newArr = arr6.filter((val) => val.branch === 'cse').map((val) => val.name);
-console.log(newArr);
+// const newArr = arr6.filter((val) => val.branch === 'cse').map((val) => val.name);
+// console.log(newArr);
+
+
+// const fun1 = () => {
+//     return "this is arrow function";
+// }
+// console.log(fun1());
+
+const fun2 = function (){
+    return "this is function expression";
+}
+
+console.log(fun2());
 
