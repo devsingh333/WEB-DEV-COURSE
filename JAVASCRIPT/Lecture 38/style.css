@@ -1,0 +1,45 @@
+
+
+
+/* #mainDiv{
+    background-color: red;
+}
+
+.childDiv{
+    margin: 30px;
+    width: 130px;
+    height: 130px;
+    background-color: pink;
+} */
+
+
+
+
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1, .box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    background-color: red;
+    width: 400px;
+    height: 400px;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin: 20px;
+    height: 80px;
+    width: 80px;
+    background-color: pink;
+}
