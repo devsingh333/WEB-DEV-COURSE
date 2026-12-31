@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: #0f172a;
+    color: white;
+}
+
+/* Password display */
+body > div:first-child {
+    width: 90%;
+    max-width: 450px;
+    min-height: 75px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+#newPass {
+    font-size: 24px;
+    color: #38bdf8;
+    overflow-wrap: anywhere;
+}
+
+#newPass:empty::before {
+    content: "Your Password";
+    color: #94a3b8;
+    font-size: 20px;
+}
+
+/* Copy icon */
+#copy {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#copy:hover {
+    transform: scale(1.15);
+}
+
+/* Range slider */
+#range {
+    width: 90%;
+    max-width: 450px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+#rangeVal {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+#rangeVal::before {
+    content: "Password Length: ";
+}
+
+/* Checkbox container */
+body > div:nth-of-type(2) {
+    width: 90%;
+    max-width: 450px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+label {
+    font-size: 17px;
+    margin-left: 10px;
+    cursor: pointer;
+    line-height: 2;
+}
+
+/* Generate button */
+#genPass {
+    width: 90%;
+    max-width: 450px;
+    padding: 15px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#genPass:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+#genPass:active {
+    transform: scale(0.98);
+}
