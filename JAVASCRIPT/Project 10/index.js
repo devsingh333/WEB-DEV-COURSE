@@ -18,9 +18,7 @@ let winningCond = [
 ];
 
 
-
-ticTac.addEventListener('click', (e)=>{
-
+function startGame(e){
     if(e.target.className !== "ticTac"){
         if(e.target.innerText === ""){
             e.target.textContent = currentPlr
@@ -29,8 +27,10 @@ ticTac.addEventListener('click', (e)=>{
             else currentPlr = "X"
         }
     }
+}
 
-})
+
+ticTac.addEventListener('click', startGame)
 
 
 
@@ -47,6 +47,7 @@ function winner() {
         if(val0 === 'O' || val0 === 'X'){
             if(val0 === val1 && val1 === val2){
                 h1.innerText = `Winner is ${val0}`
+                ticTac.removeEventListener('click', startGame)
             }   
         }
     })
