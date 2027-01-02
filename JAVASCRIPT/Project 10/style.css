@@ -38,4 +38,16 @@ body{
 }
 
 
+#restart{
+    width: 100px;
+    height: 40px;
+    font-size: 18px;
+    border-radius: 12px;
+    background-color: #ffa502;
+    cursor: pointer;
+    transition: 0.2s ease-out;
+}
 
+#restart:hover{
+    transform: scale(1.08);
+}
